@@ -1,0 +1,12 @@
+/node_modules
+/www
+/.angular
+/coverage
+/android
+/ios
+.DS_Store
+*.log
+.env
+.idea
+.vscode/*
+!.vscode/extensions.json

@@ -1,0 +1,19 @@
+{
+  "common.offline":"Offline. Showing cached information when available.",
+  "common.refresh":"Refresh",
+  "tabs.home":"Home",
+  "tabs.monitoring":"Monitor",
+  "tabs.alerts":"Alerts",
+  "tabs.irrigation":"Irrigation",
+  "tabs.pests":"Pests",
+  "auth.login":"Sign in",
+  "auth.register":"Create account",
+  "home.title":"Field work",
+  "home.subtitle":"The irrigation information you need without administrative clutter.",
+  "farms.title":"Farm and sector",
+  "monitoring.title":"Monitoring",
+  "alerts.title":"Alerts",
+  "irrigation.title":"Irrigation control",
+  "pests.title":"Pest monitoring",
+  "profile.title":"My account"
+}

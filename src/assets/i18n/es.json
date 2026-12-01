@@ -1,0 +1,19 @@
+{
+  "common.offline":"Sin conexión. Mostrando información guardada cuando esté disponible.",
+  "common.refresh":"Actualizar",
+  "tabs.home":"Inicio",
+  "tabs.monitoring":"Monitoreo",
+  "tabs.alerts":"Alertas",
+  "tabs.irrigation":"Riego",
+  "tabs.pests":"Plagas",
+  "auth.login":"Iniciar sesión",
+  "auth.register":"Crear cuenta",
+  "home.title":"Trabajo de campo",
+  "home.subtitle":"Lo importante del riego, sin distraerte con gestión administrativa.",
+  "farms.title":"Fundo y sector",
+  "monitoring.title":"Monitoreo",
+  "alerts.title":"Alertas",
+  "irrigation.title":"Control de riego",
+  "pests.title":"Monitoreo de plagas",
+  "profile.title":"Mi cuenta"
+}

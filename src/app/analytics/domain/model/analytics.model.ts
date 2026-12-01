@@ -1,0 +1,1 @@
+export interface AnalyticsDashboard{ waterUsageToday:number; estimatedWaterLoss:number; activeAlerts:number; criticalAlerts:number; onlineDevices:number; offlineDevices:number; maintenanceDevices:number; pestsDetectedToday:number; volumeUnit:string; timezone:string; from:string; to:string; coveredDeviceSeconds:number; pairedDeviceSeconds:number; }

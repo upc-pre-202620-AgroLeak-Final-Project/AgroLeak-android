@@ -1,0 +1,2 @@
+import { Injectable } from '@angular/core';import { HttpClient } from '@angular/common/http';import { environment } from '../../../environments/environment';import { Device } from '../domain/model/device.model';
+@Injectable({providedIn:'root'}) export class DeviceApi{private b=`${environment.apiUrl}/devices`;constructor(private http:HttpClient){}list(){return this.http.get<Device[]>(this.b)}get(id:string){return this.http.get<Device>(`${this.b}/${id}`)}}

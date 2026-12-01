@@ -1,0 +1,2 @@
+import { Injectable } from '@angular/core';import { HttpClient } from '@angular/common/http';import { environment } from '../../../environments/environment';import { AnalyticsDashboard } from '../domain/model/analytics.model';
+@Injectable({providedIn:'root'}) export class AnalyticsApi{private b=`${environment.apiUrl}/analytics`;constructor(private http:HttpClient){}dashboard(){return this.http.get<AnalyticsDashboard>(`${this.b}/dashboard`)}}

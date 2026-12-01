@@ -1,0 +1,5 @@
+{
+  "name": "AgroLeak Mobile",
+  "integrations": { "capacitor": {} },
+  "type": "angular"
+}
